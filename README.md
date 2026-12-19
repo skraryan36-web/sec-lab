@@ -6,3 +6,7 @@
   - `scans/`: Trivy and Semgrep JSON/TXT outputs
   - `reports/juice-shop-audit.md`: Consolidated SCA, Secret, and SAST report
 - **Note:** Conducted strictly in a local authorized lab environment.
+
+## Reports
+- `reports/juice-shop-audit.md`: Full technical SCA, Secret, SAST, and HTTP header audit
+- `reports/executive-summary.md`: Concise stakeholder overview
