@@ -1,0 +1,45 @@
+{
+  "generated_utc": "2026-12-19 21:14:34 UTC",
+  "bundle": "reports/artex/20261219T205219Z",
+  "defanged_target": "hxxp://localhost:3000",
+  "risk_score": 44,
+  "risk_rating": "MEDIUM",
+  "counts": {
+    "total": 1,
+    "secrets": 1,
+    "sca": 0,
+    "sast": 0,
+    "missing_headers": 3
+  },
+  "posture": {
+    "tls": {
+      "scheme": "http",
+      "host": "localhost",
+      "port": 3000,
+      "tls_version": null,
+      "cert_subject": null,
+      "cert_not_after": null,
+      "error": null
+    },
+    "missing_headers": [
+      "content-security-policy",
+      "strict-transport-security",
+      "referrer-policy"
+    ],
+    "cors_wildcard": true,
+    "cookie_issues": [],
+    "raw_headers_redacted": "HTTP/1.1 200 OK\nAccess-Control-Allow-Origin: *\nX-Content-Type-Options: nosniff\nX-Frame-Options: SAMEORIGIN\nPermissions-Policy: payment=(self)\nX-Recruiting: /#/jobs\nAccept-Ranges: bytes\nCache-Control: public, max-age=0\nLast-Modified: Sat, 19 Dec 2026 07:20:26 GMT\nETag: W/\"2700-1a28d2c6290\"\nContent-Type: text/html; charset=UTF-8\nContent-Length: 9984\nVary: Accept-Encoding\nDate: Sat, 19 Dec 2026 20:54:26 GMT\nConnection: keep-alive\nKeep-Alive: timeout=5\n\n"
+  },
+  "findings": [
+    {
+      "id": "private-key",
+      "engine": "trivy",
+      "category": "SECRET",
+      "severity": "HIGH",
+      "target": "juice-shop-lib/insecurity.ts",
+      "line": 21,
+      "message": "Asymmetric Private Key",
+      "sla": "P0"
+    }
+  ]
+}
