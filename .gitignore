@@ -1,0 +1,6 @@
+juice-shop-lib/
+scans/*.json
+scans/*.txt
+*.bak
+*.log
+.env
