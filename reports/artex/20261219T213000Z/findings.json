@@ -1,0 +1,55 @@
+{
+  "generated_utc": "2026-12-19 21:30:15 UTC",
+  "bundle": "reports/artex/20261219T213000Z",
+  "defanged_target": "hxxps://educatioonboardresults[.]bd/robot[.]php",
+  "risk_score": 52,
+  "risk_rating": "HIGH",
+  "counts": {
+    "total": 2,
+    "secrets": 1,
+    "sca": 0,
+    "sast": 1,
+    "missing_headers": 3
+  },
+  "posture": {
+    "tls": {
+      "scheme": "https",
+      "host": "educatioonboardresults.bd",
+      "port": 443,
+      "tls_version": "TLSv1.3",
+      "cert_subject": "commonName=*.educatioonboardresults.bd",
+      "cert_not_after": "Feb 28 10:27:43 2027 GMT",
+      "error": null
+    },
+    "missing_headers": [
+      "content-security-policy",
+      "strict-transport-security",
+      "referrer-policy"
+    ],
+    "cors_wildcard": true,
+    "cookie_issues": [],
+    "raw_headers_redacted": "HTTP/1.1 200 OK\nAccess-Control-Allow-Origin: *\nX-Content-Type-Options: nosniff\nX-Frame-Options: SAMEORIGIN\nPermissions-Policy: payment=(self)\nX-Recruiting: /#/jobs\nAccept-Ranges: bytes\nCache-Control: public, max-age=0\nLast-Modified: Sat, 19 Dec 2026 07:20:26 GMT\nETag: W/\"2700-1a28d2c6290\"\nContent-Type: text/html; charset=UTF-8\nContent-Length: 9984\nVary: Accept-Encoding\nDate: Sat, 19 Dec 2026 21:30:14 GMT\nConnection: keep-alive\nKeep-Alive: timeout=5\n\n"
+  },
+  "findings": [
+    {
+      "id": "SEM-python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected",
+      "engine": "semgrep",
+      "category": "SAST",
+      "severity": "MEDIUM",
+      "target": "artex/cirt_engine.py",
+      "line": 55,
+      "message": "Detected a dynamic value being used with urllib. urllib supports 'file://' schemes, so a dynamic value controlled by a malicious actor may allow them to read arbitrary files. Audit uses of urllib calls to ensure user data cannot control the URLs, or consider using the 'requests' library instead.",
+      "sla": "P2"
+    },
+    {
+      "id": "private-key",
+      "engine": "trivy",
+      "category": "SECRET",
+      "severity": "HIGH",
+      "target": "juice-shop-lib/insecurity.ts",
+      "line": 21,
+      "message": "Asymmetric Private Key",
+      "sla": "P0"
+    }
+  ]
+}

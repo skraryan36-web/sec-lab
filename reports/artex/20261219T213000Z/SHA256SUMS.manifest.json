@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2026-12-19 21:30:15 UTC",
+  "files": {
+    "SHA256SUMS.txt": "383432b545a392c828a7ffaaf7e5488a1d950a67e723f8f76ce942cb9c1c0f01",
+    "findings.json": "b974d43c8bd160e24d2b246f8dfbe70f0ca596c0e84fcd103faa779e29ddfc22",
+    "findings.sarif": "11c93489552b2910989066d946ccdd38d11d43db04cb054ca819a9a6ed3d9450",
+    "headers.txt": "270861e65e5360fa4cf9492e0b95e7f5da220897ed06040309ece42a93f6085a",
+    "manifest.md": "c379b18573002c0e955c6cc1d3b94c2a02ac7f3fd1cfd587b3e4e96d1c18f457",
+    "semgrep.json": "ad1b219a0fffc9bb3e33f9886f210bb780880017c7b09e0d69ea7c822dbcc5f0",
+    "trivy.json": "a245886a8d2640856c86929c83f924a1f654cbb8f2dcc1c5df4f12bf3d9727e6"
+  }
+}

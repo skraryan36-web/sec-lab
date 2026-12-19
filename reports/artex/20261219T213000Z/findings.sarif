@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "ARTEX-CIRT",
+          "version": "2.0.0",
+          "informationUri": "https://github.com/skraryan36-web/sec-lab"
+        }
+      },
+      "properties": {
+        "bundle": "20261219T213000Z"
+      },
+      "results": [
+        {
+          "ruleId": "SEM-python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected",
+          "level": "warning",
+          "message": {
+            "text": "[SAST/P2] Detected a dynamic value being used with urllib. urllib supports 'file://' schemes, so a dynamic value controlled by a malicious actor may allow them to read arbitrary files. Audit uses of urllib calls to ensure user data cannot control the URLs, or consider using the 'requests' library instead."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "artex/cirt_engine.py"
+                },
+                "region": {
+                  "startLine": 55
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "private-key",
+          "level": "error",
+          "message": {
+            "text": "[SECRET/P0] Asymmetric Private Key"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "juice-shop-lib/insecurity.ts"
+                },
+                "region": {
+                  "startLine": 21
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
